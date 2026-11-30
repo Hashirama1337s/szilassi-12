@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.1.1
 
-**Read** [TECHNICAL.md](TECHNICAL.md) · **Part A** [convex7/README.md](convex7/README.md) · **Re-run** `python reproduce.py hashes`
+**Read** [TECHNICAL.md](TECHNICAL.md) · **PDF** [paper.pdf](paper.pdf) · **Part A** [convex7/README.md](convex7/README.md) · **Re-run** `python reproduce.py hashes`
 
 ## In plain words
 
