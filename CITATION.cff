@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these results or tools, please cite them as below."
-title: "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates)"
+title: "Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (proofs with DRAT certificates)"
 authors:
   - name: "Moki & Julio"
 date-released: "2026-11-17"

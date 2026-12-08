@@ -1,6 +1,6 @@
-# Szilassi polyhedra: two computer-assisted theorems
+# Szilassi polyhedra: two certified theorems
 
-**Computer-assisted theorems with checkable proof certificates. Moki & Julio, 2026.**
+**Certified theorems with checkable proof certificates. Moki & Julio, 2026.**
 
 ## In plain words
 

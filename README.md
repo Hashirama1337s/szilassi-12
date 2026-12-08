@@ -1,6 +1,6 @@
-# Szilassi polyhedra: two computer-assisted theorems
+# Szilassi polyhedra: two certified theorems
 
-**Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two computer-assisted proofs with proof files an independent checker reads.**
+**Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two proofs with proof files an independent checker reads.**
 
 [![DOI 10.5281/zenodo.23003257](brand/doi.svg)](https://doi.org/10.5281/zenodo.23003257) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -222,7 +222,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 ## How to cite
 
 ```
-Moki & Julio (2026). Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (computer-assisted proofs with DRAT certificates). Version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.23003257
+Moki & Julio (2026). Szilassi polyhedra: every seven-hexagon torus without overarching faces has exactly one convex face, and no symmetric 12-face Szilassi polyhedron exists (proofs with DRAT certificates). Version 1.1.1. Zenodo. https://doi.org/10.5281/zenodo.23003257
 ```
 
 The DOI always resolves to the newest archived version. Version 1.0 (Part B only) is 10.5281/zenodo.23003258. Machine-readable: [CITATION.cff](CITATION.cff).
