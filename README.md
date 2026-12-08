@@ -10,42 +10,47 @@ Moki & Julio · 2026 · version 1.1.1
 
 ## In plain words
 
-**The big question.** Can a solid have every face share exactly one edge with every other face? A cube cannot: its top
+**The question.** Can a solid have every face share exactly one edge with every other face? A cube cannot: its top
 never touches its bottom. Only two are known: the tetrahedron (4 triangles) and Szilassi's polyhedron (1977), a lumpy
 ring of 7 hexagons. The next possible one would have 12 faces, and whether it exists has been open since the 1970s.
 
-![Szilassi's polyhedron in three views: seven coloured hexagonal faces, a see-through hole, and the one un-dented face labelled](figures/szilassi-polyhedron.svg)
-
-*Szilassi's polyhedron, drawn from the published exact coordinates: seven flat hexagons, one colour each. Every two of them share an edge (21 shared edges in all), and the solid is a ring with a hole you can see through. Six faces are dented, with one or two corners pointing inwards; face 7, the small face in the plane z = 4 (seen in the view from below), is the one un-dented face.*
-
-**The picture.** Proving a sudoku has no solution, and handing in your working: not every filling tried, but a chain of
+**The analogy.** Proving a sudoku has no solution, and handing in your working: not every filling tried, but a chain of
 deductions ending in a contradiction that anyone can mark line by line. Here the squares are yes/no facts about the
-shape (which side of each face's plane each corner lies on), and the rules say faces may not cross. A **SAT solver**, a
-program that hunts for a filling that obeys every rule, does the deducing; a separate small program marks its working.
-**Where the picture breaks.** Sudoku rules are exact. Ours are conditions every real solid must meet, written by us as
-code, so the proof is only as good as that translation. We tested it against exact geometry and, for Part A, wrote it
-twice, independently. Extra fillings would be harmless (they might not be real shapes); "no filling" is the answer that
-counts.
+shape (which side of each face's plane each corner lies on), and the rules say faces may not cross. A solver program
+does the deducing; a separate small checker program marks its working. Where the picture breaks: sudoku rules are
+exact, while ours are conditions every real solid must meet, written by us as code, so the proof is only as good as
+that translation. We tested it against exact geometry and, for the seven-hexagon part, wrote it twice, independently.
 
 **The surprise.** When every pair of the seven hexagons shares an edge, there is no freedom in how the faces meet:
 counting edges and corners pins down which faces meet at which edges and corners (Szilassi's pattern), so only the
 shape can vary. And every possible shape has exactly one un-dented face, never two, never none. (Grünbaum and Szilassi
 conjectured in 2009 that hexagon rings have at least six dented faces.)
 
-**What was missing.** As far as our literature search for the 2026 release found (convex7/README.md, "Prior work"),
+**What nobody knew.** As far as our literature search for the 2026 release found (convex7/README.md, "Prior work"),
 nobody had stated the seven-hexagon result. For 12 faces, the only published computer attempt (Bokowski and H., 2025)
 found no shape, and Röst and Vígh (2026) still list the case as open.
 
 **Where we are.** **Part A:** every seven-hexagon ring in which each face shares exactly one edge with every other has
 exactly one un-dented face. **Part B:** a 12-face solid of this kind cannot have any symmetry; whether a lopsided one
-exists is still open. Every proof file passes the separate checker. AI-assisted; nothing here is peer reviewed; full
+exists is still open. Every proof file passes the separate checker. What did not work: a second, independently written
+encoding of Part B never finished its half-turn cases within a 4-hour cap, so those cases rest on the main encoding
+alone, and long runs on the lopsided case (up to 5 h plus 4 h) resolved none. Nothing here is peer reviewed; full
 limits below.
 
 **Why it matters.** Nobody has built a 12-face solid of this kind, and its possible shapes are too many to try one by
 one, yet a finite file of deductions, which anyone can re-check, rules out every symmetric one.
 
-**If you want to build on this.** `python code/checkerB.py code/checkerB_tests/case08.json` decides with exact fractions
-whether a surface's faces cross. Swap in a polyhedron of your own (format in "Reproduce and reuse").
+**Magic-trick line.** Counting edges and corners leaves seven hexagons no choice in how they meet, and then a chain of
+yes/no deductions that anyone can re-check shows that every possible shape has exactly one un-dented face.
+
+**Ceiling line.** Part B covers symmetric 12-face solids only; a lopsided one is open. Part A does not cover
+seven-hexagon rings with overarching faces (faces that meet in more than one place), or anything with eight or more
+faces. If you want to build on this: `python code/checkerB.py code/checkerB_tests/case08.json` decides with exact
+fractions whether a surface's faces cross; swap in a polyhedron of your own (format in "Reproduce and reuse").
+
+![Szilassi's polyhedron in three views: seven coloured hexagonal faces, a see-through hole, and the one un-dented face labelled](figures/szilassi-polyhedron.svg)
+
+*Szilassi's polyhedron, drawn from the published exact coordinates: seven flat hexagons, one colour each. Every two of them share an edge (21 shared edges in all), and the solid is a ring with a hole you can see through. Six faces are dented, with one or two corners pointing inwards; face 7, the small face in the plane z = 4 (seen in the view from below), is the one un-dented face.*
 
 ## At a glance
 
