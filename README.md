@@ -20,7 +20,7 @@ Moki & Julio · 2026 · version 1.1.1
 
 **What nobody knew.** In 2009 Grünbaum and Szilassi conjectured that at most one of the seven can be un-dented. As far as our search found, nobody had proved it, or stated that it is always exactly one. Whether the 12-face solid exists had been open since the 1970s.
 
-**Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on our main one. An outside project has since reported all 25 with its own program (see [Others on these questions](#others-on-these-questions)). Not yet reviewed by a human expert.
+**Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on our main one. An outside project has since reported all 25 with its own program (see [People carrying these questions further](#people-carrying-these-questions-further)). Not yet reviewed by a human expert.
 
 **Why it matters.** There are too many possible shapes to try one by one, yet a finite list of deductions rules out every symmetric one.
 
@@ -213,7 +213,7 @@ orders of magnitude beyond one PC.
 - **CNF** - the standard text format for such a set of rules.
 - **Symmetry** - a rotation, reflection or other distance-preserving motion that maps the solid onto itself.
 
-## Others on these questions
+## People carrying these questions further
 
 With thanks to both. We have not re-run either proof, and neither is a review of this repository.
 The exact versions we read are in a [dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-23.md)
