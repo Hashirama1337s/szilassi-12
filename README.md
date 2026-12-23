@@ -12,6 +12,25 @@ Moki & Julio · 2026 · version 1.1.1
 
 ## In plain words
 
+**The question.** Can every face of a solid share exactly one edge with every other face? A cube fails, because its top never touches its bottom. Only two such solids are known: the tetrahedron, and Szilassi's lumpy ring of seven hexagons from 1977. The next would have 12 faces. What can we say about these shapes?
+
+**The analogy.** Imagine proving that a sudoku has no solution and handing in your working, so that anyone can mark it line by line. Here the squares are yes/no facts about a shape, and the rule is that faces may not cross. One program does the deducing, and a separate one marks it.
+
+**The surprise.** For seven hexagons there is no freedom in how the faces meet; only the shape can vary. And every possible shape has exactly one un-dented face. Never two, never none.
+
+**What nobody knew.** In 2009 Grünbaum and Szilassi conjectured that at most one of the seven can be un-dented. As far as our search found, nobody had proved it, or stated that it is always exactly one. Whether the 12-face solid exists has been open since the 1970s.
+
+**Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on the main one. Not yet reviewed by a human expert.
+
+**Why it matters.** There are too many possible shapes to try one by one, yet a finite list of deductions rules out every symmetric one.
+
+**Magic-trick line.** Seven hexagons have no choice in how they meet, and exactly one of them always stays un-dented.
+
+**Ceiling line.** A lopsided 12-face solid is still possible. For seven faces, we cover rings where each pair of faces shares exactly one edge.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** Can a solid have every face share exactly one edge with every other face? A cube cannot: its top
 never touches its bottom. Only two are known: the tetrahedron (4 triangles) and Szilassi's polyhedron (1977), a lumpy
 ring of 7 hexagons. The next possible one would have 12 faces, and whether it exists has been open since the 1970s.
@@ -47,7 +66,11 @@ yes/no deductions that anyone can re-check shows that every possible shape has e
 
 **Ceiling line.** Part B covers symmetric 12-face solids only; a lopsided one is open. Part A does not cover
 seven-hexagon rings with overarching faces (faces that meet in more than one place), or anything with eight or more
-faces. If you want to build on this: `python code/checkerB.py code/checkerB_tests/case08.json` decides with exact
+faces.
+
+</details>
+
+If you want to build on this: `python code/checkerB.py code/checkerB_tests/case08.json` decides with exact
 fractions whether a surface's faces cross; swap in a polyhedron of your own (format in "Reproduce and reuse").
 
 ![Szilassi's polyhedron in three views: seven coloured hexagonal faces, a see-through hole, and the one un-dented face labelled](figures/szilassi-polyhedron.svg)
