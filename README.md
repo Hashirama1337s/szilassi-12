@@ -20,7 +20,7 @@ Moki & Julio · 2026 · version 1.1.1
 
 **What nobody knew.** In 2009 Grünbaum and Szilassi conjectured that at most one of the seven can be un-dented. As far as our search found, nobody had proved it, or stated that it is always exactly one. Whether the 12-face solid exists had been open since the 1970s.
 
-**Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on the main one. Not yet reviewed by a human expert.
+**Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on our main one. An outside project has since reported all 25 with its own program (see [Others on these questions](#others-on-these-questions)). Not yet reviewed by a human expert.
 
 **Why it matters.** There are too many possible shapes to try one by one, yet a finite list of deductions rules out every symmetric one.
 
@@ -162,7 +162,7 @@ Questions this lets you answer:
 
 - Do the proof instances really encode what they claim? (Rebuild every CNF and compare its SHA-256 with the table.)
 - Is my own polyhedron embedded, with no faces crossing? (An exact checker reads any surface as JSON.)
-- Can I attack the case we left open, lopsided 12-face polyhedra, myself? (The encoder writes those instances.)
+- Can I try the case we left open, lopsided 12-face polyhedra, myself? (The encoder writes those instances.)
 
 **Rebuild and compare** (Python 3 with numpy; `controls` also needs python-sat). From the top folder:
 
@@ -212,6 +212,21 @@ orders of magnitude beyond one PC.
 - **DRAT proof / drat-trim** - a file recording the solver's deduction, and a small program that re-checks it.
 - **CNF** - the standard text format for such a set of rules.
 - **Symmetry** - a rotation, reflection or other distance-preserving motion that maps the solid onto itself.
+
+## Others on these questions
+
+With thanks to both. We have not re-run either proof, and neither is a review of this repository.
+The exact versions we read are in a [dated record](https://hashirama1337s.github.io/for-human-reviewers/outside-work-2026-12-23.md)
+(23 December 2026, SHA-256 `f4ddd4e1bccd417b15e49269462c1ceeab17af7139d142933b2833f6d915dbea`).
+
+- **kaoalllex**, in the [Polyhedrons](https://github.com/kaoalllex/polyhedrons) project, reports the no-symmetry result of
+  Part B with its own encoder: all 25 symmetry classes closed, with DRAT proofs checked by drat-trim and
+  [published](https://github.com/kaoalllex/polyhedrons/releases/tag/state-2026-11-01). That includes the 21 half-turn
+  classes our own second encoding never finished. Its page says no mathematician has reviewed its proofs yet.
+- **Andrei Pirozhkov** ([arXiv:2612.22739](https://arxiv.org/abs/2612.22739), 14 December 2026, a preprint) gives a
+  computer-assisted proof that no such 12-face polyhedron exists, symmetric or not, for simple faces lying in distinct
+  planes. Under those conditions it contains the conclusion of Part B. The paper compares its method with ours and says
+  its results were obtained independently.
 
 ## Open doors
 
