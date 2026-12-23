@@ -18,7 +18,7 @@ Moki & Julio · 2026 · version 1.1.1
 
 **The surprise.** For seven hexagons there is no freedom in how the faces meet; only the shape can vary. And every possible shape has exactly one un-dented face. Never two, never none.
 
-**What nobody knew.** In 2009 Grünbaum and Szilassi conjectured that at most one of the seven can be un-dented. As far as our search found, nobody had proved it, or stated that it is always exactly one. Whether the 12-face solid exists has been open since the 1970s.
+**What nobody knew.** In 2009 Grünbaum and Szilassi conjectured that at most one of the seven can be un-dented. As far as our search found, nobody had proved it, or stated that it is always exactly one. Whether the 12-face solid exists had been open since the 1970s.
 
 **Where we are.** Proved: the seven-hexagon ring always has exactly one un-dented face, and a 12-face solid of this kind cannot have any symmetry. The proof relies on our translation of the shape into yes/no rules, which we tested. A second version of the 12-face check never finished the half-turn cases, 21 of the 25 that matter, so those rest on the main one. Not yet reviewed by a human expert.
 
@@ -26,14 +26,14 @@ Moki & Julio · 2026 · version 1.1.1
 
 **Magic-trick line.** Seven hexagons have no choice in how they meet, and exactly one of them always stays un-dented.
 
-**Ceiling line.** A lopsided 12-face solid is still possible. For seven faces, we cover rings where each pair of faces shares exactly one edge.
+**Ceiling line.** Our proof does not rule out a lopsided 12-face solid; a preprint of December 2026 by A. Pirozhkov claims to. For seven faces, we cover rings where each pair of faces shares exactly one edge.
 
 <details>
 <summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** Can a solid have every face share exactly one edge with every other face? A cube cannot: its top
 never touches its bottom. Only two are known: the tetrahedron (4 triangles) and Szilassi's polyhedron (1977), a lumpy
-ring of 7 hexagons. The next possible one would have 12 faces, and whether it exists has been open since the 1970s.
+ring of 7 hexagons. The next possible one would have 12 faces, and whether it exists had been open since the 1970s.
 
 **The analogy.** Proving a sudoku has no solution, and handing in your working: not every filling tried, but a chain of
 deductions ending in a contradiction that anyone can mark line by line. Here the squares are yes/no facts about the
@@ -49,11 +49,11 @@ conjectured in 2009 that hexagon rings have at least six dented faces.)
 
 **What nobody knew.** As far as our literature search for the 2026 release found (convex7/README.md, "Prior work"),
 nobody had stated the seven-hexagon result. For 12 faces, the only published computer attempt (Bokowski and H., 2025)
-found no shape, and Röst and Vígh (2026) still list the case as open.
+found no shape, and Röst and Vígh (2026) still list the case as open. A claimed answer appeared in December 2026; see Open doors.
 
 **Where we are.** **Part A:** every seven-hexagon ring in which each face shares exactly one edge with every other has
 exactly one un-dented face. **Part B:** a 12-face solid of this kind cannot have any symmetry; whether a lopsided one
-exists is still open. Every proof file passes the separate checker. What did not work: a second, independently written
+exists is not settled here. Every proof file passes the separate checker. What did not work: a second, independently written
 encoding of Part B never finished its half-turn cases within a 4-hour cap, so those cases rest on the main encoding
 alone, and long runs on the lopsided case (up to 5 h plus 4 h) resolved none. Nothing here is peer reviewed; full
 limits below.
@@ -64,7 +64,7 @@ one, yet a finite file of deductions, which anyone can re-check, rules out every
 **Magic-trick line.** Counting edges and corners leaves seven hexagons no choice in how they meet, and then a chain of
 yes/no deductions that anyone can re-check shows that every possible shape has exactly one un-dented face.
 
-**Ceiling line.** Part B covers symmetric 12-face solids only; a lopsided one is open. Part A does not cover
+**Ceiling line.** Part B covers symmetric 12-face solids only; it does not settle a lopsided one. Part A does not cover
 seven-hexagon rings with overarching faces (faces that meet in more than one place), or anything with eight or more
 faces.
 
@@ -101,7 +101,7 @@ Full technical record: [TECHNICAL.md](TECHNICAL.md).
 ## What we do not claim
 
 - Seven-hexagon rings *with* overarching faces, and anything with eight or more faces (Part A).
-- Whether a 12-face Szilassi polyhedron without symmetry exists: open (Part B). Long runs on several maps (up to 5 h
+- Whether a 12-face Szilassi polyhedron without symmetry exists: not settled here (Part B); see Open doors for a later claimed proof. Long runs on several maps (up to 5 h
   plus 4 h) resolved none.
 - Whether all 15 oriented-matroid classes found in Part A are realisable as actual solids.
 - The SAT encodings use necessary conditions only; their correctness rests on the encoders, which are checked against
@@ -162,7 +162,7 @@ Questions this lets you answer:
 
 - Do the proof instances really encode what they claim? (Rebuild every CNF and compare its SHA-256 with the table.)
 - Is my own polyhedron embedded, with no faces crossing? (An exact checker reads any surface as JSON.)
-- Can I attack the open case, lopsided 12-face polyhedra, myself? (The encoder writes those instances.)
+- Can I attack the case we left open, lopsided 12-face polyhedra, myself? (The encoder writes those instances.)
 
 **Rebuild and compare** (Python 3 with numpy; `controls` also needs python-sat). From the top folder:
 
@@ -218,13 +218,14 @@ orders of magnitude beyond one PC.
 What this work leaves open, and what we noticed along the way but did not follow up, for anyone who wants to take the next step.
 
 - **A lopsided 12-face polyhedron.** Part B rules out every symmetric 12-face polyhedron in which each face shares exactly
-  one edge with every other. Whether one with no symmetry at all exists is still unknown. *Status:* open according to
-  Röst and Vígh 2026 (arXiv:2609.32998, Section 5: "the case of twelve faces, each pair sharing exactly one edge, remains
-  open"). *Start here:* `code/write_cnf.py MAP full orient` writes the instance for any of the 59 face patterns;
+  one edge with every other. Whether one with no symmetry at all exists was open when we published, according to
+  Röst and Vígh 2026 (arXiv:2609.32998, Section 5). *Status:* answered since, if the proof stands (updated 23 December
+  2026): A. Pirozhkov ([arXiv:2612.22739](https://arxiv.org/abs/2612.22739), 14 December 2026) gives a computer-assisted
+  proof that no such 12-face polyhedron exists, symmetric or not, for simple faces lying in distinct planes. It is a
+  preprint; we have not checked it. *Start here:* `code/write_cnf.py MAP full orient` writes the instance for any of the 59 face patterns;
   Section 7 of [TECHNICAL.md](TECHNICAL.md) lists what was tried, which encodings sped up the symmetric cases and which
   made the solver slower. Our long runs (up to 5 h plus 4 h) resolved none, and a cube-based estimate puts these instances
-  several orders of magnitude beyond one PC. *Ceiling:* either a third known polyhedron in which every two faces share
-  exactly one edge, or a proof that none with 12 faces exists.
+  several orders of magnitude beyond one PC. *Ceiling:* an independent check of that proof.
 - **The rest of the hexagon-ring conjecture.** Grünbaum and Szilassi conjectured that every ring-shaped polyhedron
   built only from hexagons has at least six dented faces. Part A settles seven-hexagon rings without overarching faces.
   Seven-hexagon rings *with* overarching faces, and rings of eight or more hexagons, are not covered. *Status:* open
