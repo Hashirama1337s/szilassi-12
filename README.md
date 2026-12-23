@@ -2,6 +2,8 @@
 
 **Every ring of seven hexagons in which each face shares exactly one edge with every other has exactly one un-dented face, and the next possible such solid, with twelve faces, cannot have any symmetry: two proofs with proof files an independent checker reads.**
 
+![Every face touches every face: Seven hexagons in a ring, each sharing an edge with all the others. Exactly one, un-dented face (no overarching faces).](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23003257](brand/doi.svg)](https://doi.org/10.5281/zenodo.23003257) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.1.1
